@@ -12,7 +12,11 @@ La Siesta Hoi An Resort & Spa is also home to an array of dining options that ca
 
 For those seeking relaxation, the award-winning La Spa provides a sanctuary for rejuvenation. With treatments ranging from Himalayan salt stones to four-hands massages, the spa is a haven for those looking to unwind and restore their well-being.
 
+![La Spa](https://lasiestahoianresort.com/wp-content/uploads/2024/08/la-spa-banner.jpg)
+
 The resort's commitment to excellence extends to its personalized service, which has earned it a top traveler rating on TripAdvisor. The attentive staff at La Siesta Hoi An Resort & Spa go above and beyond to ensure that every guest's stay is memorable, from the moment they arrive to the time they depart.
+
+![Best hotel in Vietnam](https://lasiestahoianresort.com/wp-content/uploads/2024/08/best-hotel-in-vietnam-900.jpg)
 
 La Siesta Hoi An Resort & Spa is more than just a destination; it is a journey into the heart of Hoi An's culture and luxury. It is a place where the spirit and essence of true Hoi An hospitality come to life, inviting guests to discover the magic of this timeless city.
 
