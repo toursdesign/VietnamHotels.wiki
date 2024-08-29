@@ -32,4 +32,4 @@ In an era where sustainability is paramount, **The Flower Boutique Hotel** is de
 
 Choosing **[The Flower Boutique Hotel](https://flowerboutiquehotel.com)** means embracing a unique blend of comfort, culture, and community in the heart of Hanoi. Whether you’re visiting for business or leisure, this boutique hotel promises an enriching experience that reflects the essence of Vietnam. Discover the charm and hospitality of **The Flower Boutique Hotel**—your home away from home in the enchanting city of Hanoi.
 
-The Flower Boutique Hotel Official wwebsite: https://flowerboutiquehotel.com
+The Flower Boutique Hotel Official website: https://flowerboutiquehotel.com
